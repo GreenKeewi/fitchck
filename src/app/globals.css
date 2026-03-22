@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f9f6f5;
+  --foreground: #2f2e2e;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.font-headline {
+  font-family: var(--font-epilogue);
+}
+
+.font-body {
+  font-family: var(--font-be-vietnam-pro);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.masonry-grid {
+  column-count: 2;
+  column-gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .masonry-grid {
+    column-count: 3;
+  }
+}
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 4;
+  }
+}
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}
