@@ -77,7 +77,7 @@ export default function GeneratePage() {
       </section>
 
       {/* Vibe Input Section */}
-      <section className="mb-10">
+      <section className="mb-6">
         <div className="relative group">
           <label className="block text-[10px] uppercase tracking-[0.2em] font-bold text-[#5c5b5b] mb-2 px-1">
             What&apos;s the occasion?
@@ -96,7 +96,7 @@ export default function GeneratePage() {
       <button
         onClick={handleGenerate}
         disabled={isGenerating}
-        className="w-full bg-[#a9ee57] text-[#254100] font-headline font-extrabold text-lg py-6 rounded-2xl shadow-xl hover:scale-[1.02] active:scale-95 transition-all mb-8 flex items-center justify-center gap-3 disabled:opacity-50 disabled:scale-100"
+        className="w-full bg-[#a9ee57] text-[#254100] font-headline font-extrabold text-base py-4 rounded-2xl shadow-xl hover:scale-[1.02] active:scale-95 transition-all mb-6 flex items-center justify-center gap-3 disabled:opacity-50 disabled:scale-100"
       >
         {isGenerating ? 'Cooking... 👨‍🍳' : 'Generate Fit 🪄'}
       </button>
@@ -114,7 +114,7 @@ export default function GeneratePage() {
             )}
           </div>
 
-          <div className="bg-white p-8 rounded-[2rem] shadow-sm flex flex-col items-center gap-2">
+          <div className="bg-white p-5 rounded-[2rem] shadow-sm flex flex-col items-center gap-2">
             {/* Mannequin Style Vertical Stack */}
             {outerwear && (
               <div className="w-full max-w-[280px] aspect-[4/5] rounded-2xl overflow-hidden bg-gray-50 border border-gray-100">

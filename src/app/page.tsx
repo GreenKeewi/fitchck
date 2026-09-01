@@ -39,12 +39,12 @@ export default function ClosetPage() {
     : items.filter(item => item.category === activeCategory);
 
   return (
-    <div className="px-6 max-w-7xl mx-auto">
+    <div className="px-4 max-w-7xl mx-auto">
       {/* Filter Row */}
-      <nav className="flex overflow-x-auto gap-3 py-4 no-scrollbar scroll-smooth sticky top-16 bg-[#f9f6f5] z-40">
+      <nav className="flex overflow-x-auto gap-2 py-3 no-scrollbar scroll-smooth sticky top-13 bg-[#f9f6f5] z-40">
         <button
           onClick={() => setActiveCategory('All')}
-          className={`whitespace-nowrap px-6 py-2.5 rounded-full font-bold tracking-tight text-sm transition-all ${
+          className={`whitespace-nowrap px-4 py-2 rounded-full font-bold tracking-tight text-xs transition-all ${
             activeCategory === 'All'
               ? 'bg-[#a9ee57] text-[#254100]'
               : 'bg-white/50 text-[#2f2e2e] font-medium hover:bg-white'
@@ -56,7 +56,7 @@ export default function ClosetPage() {
           <button
             key={cat}
             onClick={() => setActiveCategory(cat)}
-            className={`whitespace-nowrap px-6 py-2.5 rounded-full font-medium text-sm transition-all ${
+            className={`whitespace-nowrap px-4 py-2 rounded-full font-medium text-xs transition-all ${
               activeCategory === cat
                 ? 'bg-[#a9ee57] text-[#254100] font-bold'
                 : 'bg-white/50 text-[#2f2e2e] hover:bg-white'
@@ -102,8 +102,8 @@ export default function ClosetPage() {
       )}
 
       {/* Floating Action Button */}
-      <button className="fixed bottom-24 right-6 z-50 w-16 h-16 rounded-full bg-[#a9ee57] text-[#254100] shadow-[0_20px_40px_rgba(47,46,46,0.15)] flex items-center justify-center hover:scale-110 active:scale-90 transition-all duration-200">
-        <span className="material-symbols-outlined text-3xl font-bold">add</span>
+      <button className="fixed bottom-20 right-5 z-50 w-13 h-13 rounded-full bg-[#a9ee57] text-[#254100] shadow-[0_20px_40px_rgba(47,46,46,0.15)] flex items-center justify-center hover:scale-110 active:scale-90 transition-all duration-200">
+        <span className="material-symbols-outlined text-2xl font-bold">add</span>
       </button>
     </div>
   );
